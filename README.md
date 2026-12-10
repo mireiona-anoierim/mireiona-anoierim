@@ -1,12 +1,10 @@
-# 👩🏻‍💻 Hi, I'm Mireia
+# 👩🏻‍💻 Hi, I'm Mirella
 
 **Data Analyst Trainee: SQL - Pandas - Power BI**
 
 👋🏻 I'm Mirella, currently developing my skills in Data Analytics while working remotely as a Data Quality Reviewer.
 
-🎯 I'm currently looking for opportunities to apply my data analytics training to real-world projects while continuing to develop my technical skills.
-
-📫 Reach me at: [mirellasarda@gmail.com](mailto\:mirellasarda@gmail.com)
+📫 Reach me at: [dantewithapurpletongue@gmail.com](mailto\:dantewithapurpletongue@gmail.com)
 
 🔗 [LinkedIn](https://www.linkedin.com/in/m-sarda/)
 
@@ -28,13 +26,13 @@
 
 **2026 – Now | Data Analyst Training @ IT Academy (with UPC)**
 
-🗄️ MySQL · BigQuery · NoSQL · 🐍 Python · Pandas · REST APIs · 📊 Power BI
+🗄️ MySQL · 🔎 BigQuery · 🐍 Python · 🐼 Pandas · 📊 Power BI
 
 📈 Descriptive Statistics · Data Analysis · Data Visualization · Dashboards & Reports
 
 **2025 | M.A. in Information Science @ University of Groningen**
 
-💻 SQL · Python for Cultural Analytics
+🗄️ SQL · 🐍 Python for Cultural Analytics
 
 🔎 Hate Speech · Irony in Advertising · AI · Blockchain
 
@@ -66,8 +64,8 @@ Previous experience in Business Development across:
 
 ### 🌍 Languages
 
-🏳️ Catalan 🇪🇸 Spanish (C2)
-🇬🇧 English 🇮🇹 Italian (C1)
+🏳️ Catalan (C2) 🇪🇸 Spanish (C2)
+🇨🇦 English (C1) 🇮🇹 Italian (C1)
 🇫🇷 French (B2)
 
 ---
